@@ -1,0 +1,15 @@
+1) Implement decision tree classifier class with different impurity criteria, such as Gini and Entropy.
+Try your implementation on the iris dataset.
+
+2) Implement a tree vizualisation (it can be a plain if-else text).
+
+3) Experimental study:
+On the breast cancer dataset, use cross-validation to select the decision tree model (depth and impurity criterion) that yield the best prediction score on unseen data.
+Show the chosen tree model.
+https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html#sklearn.datasets.load_breast_cancer
+
+4) Implement a regression tree algorithm and do an experimental study on the california housing dataset: https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html#sklearn.datasets.fetch_california_housing
+
+5) Compare your implementation with scikit-learn decision trees. https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html
+
+6) Propose an experimental study of the scikit-learn implementations of SVM vs DecisionTrees vs KNN on the real world dataset kdd cup 1999 https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_kddcup99.html .
