@@ -2,6 +2,18 @@
 
 These implementations expose how a decision tree chooses a split, how AdaBoost shifts weight toward difficult examples and how least squares fits a linear model. The notebooks pair algorithm steps with numerical examples.
 
+## Three boosting losses on the same split
+
+Run [Boosting.ipynb](TD/TD2/Boosting.ipynb) from the first cell. It generates 1,000 noisy two-moon examples locally and uses 200 for training. Each ensemble has a budget of 50 depth-five trees. No external data or accelerator is required.
+
+| Loss | How each stage is fitted | Test accuracy |
+|---|---|---:|
+| Exponential | Reweight misclassified points | 89.875% |
+| Squared | Fit residual signs using residual magnitudes | 87.125% |
+| Logistic | Take a Newton step along the tree prediction | 90.250% |
+
+These are single-split results with NumPy 1.26.4 and scikit-learn 1.3.2. The scikit-learn comparison also scored 90.250% in that environment. Its default boosting algorithm varies by version. The small differences here do not establish superiority.
+
 ## What’s inside
 
 - **Decision trees** from scratch (`TD/TD1/decision_tree_students.py`) with
