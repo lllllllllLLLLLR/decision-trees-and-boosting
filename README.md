@@ -1,9 +1,8 @@
-# Classical ML from Scratch — Decision Trees, Adaboost, OLS
+# Decision trees, boosting and least squares
 
-Lab / TD code for the M1 *Machine Learning Algorithms* course (Lectures 1-6
-plus exercise sessions). Lecture PDFs are intentionally not tracked.
+These implementations expose how a decision tree chooses a split, how AdaBoost shifts weight toward difficult examples and how least squares fits a linear model. The notebooks pair algorithm steps with numerical examples.
 
-## Highlights
+## What’s inside
 
 - **Decision trees** from scratch (`TD/TD1/decision_tree_students.py`) with
   entropy / Gini split implementations.
@@ -41,6 +40,5 @@ TD/
 
 ## Notes
 
-- Coursework / TD exercises for the M1 ML Algorithms class.
 - Lectures 1-6 directories in the source tree contained only PDF slides, so no
   lecture subfolders are created here.
