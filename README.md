@@ -1,6 +1,18 @@
-# Decision trees, boosting and least squares
+# Decision Trees and Boosting
 
 These implementations expose how a decision tree chooses a split, how AdaBoost shifts weight toward difficult examples and how least squares fits a linear model. The notebooks pair algorithm steps with numerical examples.
+
+[Read the split search](TD/TD1/decision_tree_students.py) · [Project index](https://github.com/lllllllllLLLLLR/lllllllllLLLLLR#projects-by-research-area) · Jan – Feb 2026 source files · GitHub, Oct 2026
+
+![Synthetic two-moon data used to compare boosting losses. Noise makes some examples near the boundary ambiguous.](docs/figures/two-moons.png)
+
+_Synthetic two-moon data used to compare boosting losses. Noise makes some examples near the boundary ambiguous._ [Notebook · cell 4](TD/TD2/Boosting.ipynb)
+
+## What to check
+
+On XOR, the first split can give zero immediate gain even though a second split separates the classes. The test suite also checks constant columns and adjacent floating-point values.
+
+Run `python -m unittest discover -s TD/TD1`, then print the Iris rules with the command below.
 
 ## Inspect a tree prediction
 
