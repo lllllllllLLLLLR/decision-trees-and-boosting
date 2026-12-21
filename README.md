@@ -2,6 +2,12 @@
 
 These implementations expose how a decision tree chooses a split, how AdaBoost shifts weight toward difficult examples and how least squares fits a linear model. The notebooks pair algorithm steps with numerical examples.
 
+## Inspect a tree prediction
+
+Run `python TD/TD1/decision_tree_students.py` to print the learned rules. A depth-three entropy tree classified **42 of 45** held-out Iris samples correctly in a stratified split with seed 42. The splitter checks midpoints of distinct feature values and stops at pure nodes, constant inputs or the depth limit. The implementation favors readable rules over training speed.
+
+Run `python -m unittest discover -s TD/TD1` for five checks covering impurity, XOR, stopping, input validation and adjacent floating-point values.
+
 ## Three boosting losses on the same split
 
 Run [Boosting.ipynb](TD/TD2/Boosting.ipynb) from the first cell. It generates 1,000 noisy two-moon examples locally and uses 200 for training. Each ensemble has a budget of 50 depth-five trees. No external data or accelerator is required.
